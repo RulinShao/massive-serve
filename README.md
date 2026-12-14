@@ -185,7 +185,12 @@ pip install --upgrade massive-serve
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Massive Serve's original code is licensed under the [MIT License](LICENSE).
+
+The files in [`massive_serve/contriever/src/`](massive_serve/contriever/src/) come from
+[Contriever](https://github.com/facebookresearch/contriever) (copyright Facebook, Inc. and its affiliates)
+and are licensed separately under [CC BY-NC 4.0](https://github.com/facebookresearch/contriever/blob/main/LICENSE).
+We adjusted imports in `contriever.py` and `utils.py` to use the Massive Serve package path.
 
 
 # Citation
